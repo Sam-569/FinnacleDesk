@@ -35,11 +35,13 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.The app has a chat UI, a Python server, a handler and a Gemini client. Each part has its own job, so it's easier to manage and debug.
 2.
 3.
-4.
-5.
+4.when the gemini response fails the chatbot retries the calls with exponential backoff  for first 1 second then 2 then 3 and if still no response is reached then it returns an error
+
+5.We use dummy employee data for testing. API keys are stored in .env instead of being written directly in the code.
+
 6.
-7.
+7.We track token usage, API cost and response time. LangSmith helps us monitor these things for each request.
 8.
