@@ -141,3 +141,13 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Done:** Updated guide-state.md and audit.md; running git add and key check now.
 
 **Decision:** Preparing to commit Module 1.
+
+---
+
+## Finish complete, 2026-12-09T08:18:17Z
+
+**Student said:** (continuing)
+
+**Done:** Staged 7 files (gemini_client.py + 6 guide-docs); key check found nothing; committed as "Module 1: the Gemini call" (commit b4242ec).
+
+**Decision:** Module 1 complete.
