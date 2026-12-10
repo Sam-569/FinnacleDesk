@@ -42,6 +42,6 @@ For each question, write two or three sentences in your own words, with one real
 
 5.We use dummy employee data for testing. API keys are stored in .env instead of being written directly in the code.
 
-6.We use cosine similarity to find handbook rules that are closest in meaning to the question. We use top-k search to retrieve the best matching rules. We also use a Python set to check whether the rule IDs mentioned by Gemini actually exist in the retrieved results.
+6.We use cosine similarity to find handbook rules that are closest in meaning to the question. We also use a Python set to check whether the rule IDs mentioned by Gemini actually exist in the retrieved results.
 7.We track token usage, API cost and response time. LangSmith helps us monitor these things for each request.
 8.
