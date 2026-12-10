@@ -36,12 +36,21 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.The app has a chat UI, a Python server, a handler and a Gemini client. Each part has its own job, so it's easier to manage and debug.
+1.3a) We have a chatbot connected to an MCP server. The MCP server has tools which the AI can use. We added a claims tool so employees can check their own expense claims.
+
 2.We use RAG to make sure Gemini answers using the handbook instead of relying only on its own knowledge.we retrieve the relevant rules using vector similarity and validate the rule IDs before showing them as sources.any made up rules dont pass the citations thus get rejected
 3.
 4.when the gemini response fails the chatbot retries the calls with exponential backoff  for first 1 second then 2 then 3 and if still no response is reached then it returns an error
+3.3a)The AI cannot check another employee's claims. The employee ID comes from the server, not from the user's message. Also, the claims tool does not accept any input from the AI.
 
 5.We use dummy employee data for testing. API keys are stored in .env instead of being written directly in the code.
+5.3a)We use dummy employee and claim data for testing. The employee ID is passed separately through MCP metadata, so the AI cannot change it or ask for another employee's data.
 
 6.We use cosine similarity to find handbook rules that are closest in meaning to the question. We also use a Python set to check whether the rule IDs mentioned by Gemini actually exist in the retrieved results.
+
+
 7.We track token usage, API cost and response time. LangSmith helps us monitor these things for each request.
-8.
+7.3a)We use LangSmith to track token usage, cost and response time. The claims tool itself reads data from a CSV file, while Gemini is used to generate the final response.
+
+
+8.3a)In Module 3a, I worked on the MCP claims tool, which allows employees to check their own expense claims. I used the given starter code, made changes in server.py and tested it with different employee IDs to make sure users could only see their own claims.
